@@ -12,9 +12,9 @@ I'm a student in the M&T program at Penn, where I study finance @ Wharton and CS
 
 ### Working in payments
 
-I'm currently working at [Natural](https://www.natural.com/) as an Engineer. In the past, I built [Orbete](https://www.orbete.com/), and worked at Stripe, Blockchain Capital, Bullish, and Zopper.
+In the past, I was an Engineer at [Natural](https://www.natural.com/), an agentic payments startup, built [Orbete](https://www.orbete.com/), and worked at Stripe, Blockchain Capital, Bullish, and Zopper.
 
-I'm currently working at [Natural](https://www.natural.com/) as an Engineer. In the past, I built [Orbete](https://www.orbete.com), a credit layer based on stablecoin transaction behavior, and worked at Stripe to better understand how payments reach meaningful scale. I've also spent time with Blockchain Capital, Bullish, Zopper, Penn Blockchain, the Wharton Innovation Fund, and Wharton's Stevens Center Fintech Fellowship.
+In the past, I was an Engineer at [Natural](https://www.natural.com/), an agentic payments startup, built [Orbete](https://www.orbete.com), a credit layer based on stablecoin transaction behavior, and worked at Stripe to better understand how payments reach meaningful scale. I've also spent time with Blockchain Capital, Bullish, Zopper, Penn Blockchain, the Wharton Innovation Fund, and Wharton's Stevens Center Fintech Fellowship.
 
 ### Growing up in Noida
 
