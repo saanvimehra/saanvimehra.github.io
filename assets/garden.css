@@ -204,3 +204,7 @@ button {font-size:inherit}
 .reading-page .prose figure img {display:block;max-width:100%;height:auto;max-height:min(82vh,760px);margin:0 auto;border-radius:3px}
 .reading-page .prose figcaption {margin-top:.75rem;color:var(--muted);font-size:.86em;line-height:1.5;text-align:center;text-wrap:balance}
 .reading-page .prose figcaption a {color:var(--muted);text-decoration-color:var(--rule)}
+/* The squeezable copy of the mango sits over the photograph, with room to bulge. */
+.mango-squish {position:absolute;left:-22%;top:-22%;width:144%;height:144%;pointer-events:none;visibility:hidden}
+.squishing .mango-squish {visibility:visible}
+.squishing .mango-portrait img {visibility:hidden}

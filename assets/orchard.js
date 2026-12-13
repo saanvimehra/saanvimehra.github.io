@@ -189,8 +189,108 @@ function paintSplash(x,y,radius,time) {
   j.restore();
 }
 
+
+// Twist: while the mango is held, it is wrung as if one hand held the top and the other the
+// bottom, turning in opposite directions. Each row of the fruit is a slice of a turning
+// cylinder: the top turns one way and the bottom the other, so the skin spirals across the
+// whole mango and tightest at the waist, which draws in thin. The two lobes lean apart.
+// Every pixel is redrawn from the photograph each frame. The motion eases in, holds, and
+// unwinds when let go, without shaking.
+const squish = (() => {
+  const photo = squeeze.querySelector('.mango-portrait img');
+  const canvas = document.createElement('canvas');
+  canvas.className = 'mango-squish';
+  canvas.setAttribute('aria-hidden', 'true');
+  photo.after(canvas);
+  const c = canvas.getContext('2d');
+  const PAD = .22, CENTRE = .48, WAIST = .5, TURN = 2.4, PINCH = .6, LEAN = .16, RIM = .07;
+  const TAU = 2 * Math.PI, ARC = 2048;
+  // Lookup tables: the angle round the cylinder for a position across the row, and back again.
+  const around = Float32Array.from({length: ARC + 1}, (_, i) => Math.asin(2 * i / ARC - 1));
+  const across = Float32Array.from({length: ARC + 1}, (_, i) => {
+    let phi = -Math.PI / 2 + TAU * i / ARC;
+    if (phi > Math.PI / 2) phi = Math.PI - phi;   // skin coming round from the back
+    return RIM + (1 - 2 * RIM) * (Math.sin(phi) + 1) / 2;
+  });
+  let src, out, twist = 0, grip = 0, unwind;
+  const ease = x => 1 - Math.pow(1 - x, 3);
+  function prepare() {
+    const ratio = Math.min(devicePixelRatio || 1, 2);
+    const w = Math.round(photo.offsetWidth * ratio), h = Math.round(photo.offsetHeight * ratio);
+    if (src && src.w === w && src.h === h) return true;
+    const probe = document.createElement('canvas');
+    probe.width = w; probe.height = h;
+    const g = probe.getContext('2d', {willReadFrequently: true});
+    g.drawImage(photo, 0, 0, w, h);
+    let data;
+    try { data = g.getImageData(0, 0, w, h); } catch { return false; }
+    const left = new Int32Array(h), right = new Int32Array(h);
+    for (let y = 0; y < h; y++) {
+      left[y] = right[y] = -1;
+      for (let x = 0; x < w; x++) if (data.data[(y * w + x) * 4 + 3] > 40) { if (left[y] < 0) left[y] = x; right[y] = x + 1; }
+    }
+    const pw = Math.round(w * PAD), ph = Math.round(h * PAD);
+    canvas.width = w + 2 * pw; canvas.height = h + 2 * ph;
+    out = c.createImageData(canvas.width, canvas.height);
+    src = {w, h, pw, ph, left, right, pixels: new Uint32Array(data.data.buffer), view: new Uint32Array(out.data.buffer),
+           narrow: new Float32Array(h), turn: new Float32Array(h)};
+    return true;
+  }
+  function draw() {
+    if (!c || !photo.complete || !photo.naturalWidth || !prepare()) return false;
+    const {w, h, pw, ph, left, right, pixels, view, narrow, turn} = src;
+    // Per row of the photograph: how far the waist draws in, and how far that slice turns.
+    for (let y = 0; y < h; y++) {
+      const v = y / h, z = (v - WAIST) / .12;
+      narrow[y] = 1 - PINCH * grip * Math.exp(-z * z);
+      turn[y] = TURN * twist * (.55 * (WAIST - v) / WAIST + .45 * Math.tanh((WAIST - v) / .08));
+    }
+    view.fill(0);
+    const cx = CENTRE * w, wy = WAIST * h, W = canvas.width, H = canvas.height;
+    for (let Y = 0; Y < H; Y++) {
+      const y = Y - ph, lean = -LEAN * twist * Math.tanh((wy - y) / (.12 * h));
+      const cos = Math.cos(lean), sin = Math.sin(lean), dy = y - wy;
+      for (let X = 0; X < W; X++) {
+        const dx = X - pw - cx;
+        const row = Math.round(wy + dx * sin + dy * cos);
+        if (row < 0 || row >= h || left[row] < 0) continue;
+        const l = left[row], span = right[row] - l;
+        const u = (cx + (dx * cos - dy * sin) / narrow[row] - l) / span;
+        if (u < 0 || u > 1) continue;
+        let phi = around[Math.round(u * ARC)] + turn[row] + Math.PI / 2;
+        phi -= TAU * Math.floor(phi / TAU);
+        view[Y * W + X] = pixels[row * w + Math.min(w - 1, Math.round(l + across[Math.round(phi / TAU * ARC)] * span))];
+      }
+    }
+    c.putImageData(out, 0, 0);
+    return true;
+  }
+  return {
+    hold(age) {
+      if (reduced.matches) return;
+      cancelAnimationFrame(unwind);
+      twist = ease(Math.min(1, age / 2.2));
+      grip = ease(Math.min(1, age / .6));
+      if (draw()) squeeze.classList.add('squishing');
+    },
+    release() {
+      if (!squeeze.classList.contains('squishing')) return;
+      const fromTwist = twist, fromGrip = grip, start = performance.now();
+      const step = now => {
+        const t = Math.min(1, (now - start) / 350), left = 1 - ease(t);
+        twist = fromTwist * left; grip = fromGrip * left;
+        draw();
+        if (t < 1) unwind = requestAnimationFrame(step);
+        else squeeze.classList.remove('squishing');
+      };
+      unwind = requestAnimationFrame(step);
+    },
+    redraw() { src = null; if (squeeze.classList.contains('squishing')) draw(); },
+  };
+})();
+
 const holdThreshold = 240;
-const panStart = 4.4, panEnd = 6.5;
+const panStart = 3.4, panEnd = 5.5;
 const fadeStart = panEnd + 4, finish = fadeStart + .6;
 function bounded(value) { return Math.max(0, Math.min(1, value)); }
 
@@ -200,6 +300,7 @@ function renderPour(age) {
   const pan = bounded((age-panStart)/(panEnd-panStart));
   const position = quiet ? Number(pan===1) : pan*pan*(3-2*pan);
   journey.style.setProperty('--camera', (-travel*position)+'px');
+  squish.hold(age);
   if (pan===1 && !intro.classList.contains('quote-finished')) {
     intro.classList.add('quote-finished');
     spoken.textContent = firstClause+' '+lastClause+' '+byline;
@@ -224,6 +325,7 @@ function stopPress() {
     for (const el of document.querySelectorAll('.inside-garden,.footer,.skip')) el.inert=false;
   }
   squeeze.classList.remove('pressing');
+  squish.release();
   intro.classList.remove('quote-finished');
   journey.style.removeProperty('--camera');
   intro.style.removeProperty('opacity');
@@ -290,6 +392,7 @@ squeeze.addEventListener('blur',cancelContact);
 window.addEventListener('blur',cancelContact);
 document.addEventListener('visibilitychange',()=>{if(document.hidden) cancelContact();});
 window.addEventListener('resize',()=>{
+  squish.redraw();
   if (press) measurePour();
 });
 skipPour.addEventListener('click',event=>{event.preventDefault();enter();});
@@ -312,14 +415,13 @@ window.addEventListener('popstate', () => {
   backingUp = false;
 });
 window.addEventListener('hashchange',syncLocation);
+// Coming back from an article or another page opens the tree where the visitor left it,
+// rather than replaying the mango. Going back within the homepage still returns to the mango.
 window.addEventListener('pageshow', event => {
-  const activation = window.navigation?.activation;
-  const traversal = event.persisted || activation?.navigationType === 'traverse' ||
+  const traversal = event.persisted || window.navigation?.activation?.navigationType === 'traverse' ||
                     performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
-  const from = activation?.from;
-  const here = window.navigation?.currentEntry;
-  if (traversal && (!from || !here || from.index < 0 || from.index > here.index)) returnToMango();
-  else syncLocation();
+  if (traversal && !location.hash) history.replaceState(history.state, '', location.pathname + location.search + '#tree');
+  syncLocation();
 });
 
 // Prepare the recording during the first gesture, including a squeeze. There
