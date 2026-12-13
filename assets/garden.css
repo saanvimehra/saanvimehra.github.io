@@ -187,20 +187,20 @@ button {font-size:inherit}
 }
 @media print {.piece-page :is(.footer,.back-link,.skip) {display:none}}
 /* Article bullets: a drawn "element of" (∈), set like the bio list's Venn markers. */
-.prose ul {list-style:none;padding:0}
-.prose ul li {position:relative;padding-inline-start:2.3rem}
-.prose ul li+li {margin-top:1.12em}
-.prose ul li::before {
+.reading-page .prose ul {list-style:none;padding:0}
+.reading-page .prose ul li {position:relative;padding-inline-start:2.3rem}
+.reading-page .prose ul li+li {margin-top:1.12em}
+.reading-page .prose ul li::before {
   content:"";position:absolute;inset-inline-start:.2rem;top:calc(.85em - 11px);width:20px;height:22px;background:var(--link-ink);
   -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 22'%3E%3Cpath d='M16.5 4.5H11a6.5 6.5 0 0 0 0 13h5.5M4.5 11H15' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3C/svg%3E") center/contain no-repeat;
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 22'%3E%3Cpath d='M16.5 4.5H11a6.5 6.5 0 0 0 0 13h5.5M4.5 11H15' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3C/svg%3E") center/contain no-repeat
 }
-@media (max-width:680px) {.prose ul li {padding-inline-start:2.15rem}}
+@media (max-width:680px) {.reading-page .prose ul li {padding-inline-start:2.15rem}}
 /* Hover cards inside articles, styled like the bio's. */
-.prose .gloss-trigger {color:var(--link-ink)}
-.prose .gloss > :is(.gloss-link,.gloss-trigger) {color:var(--link-ink);text-decoration:underline dotted var(--original-green) 1.5px;text-underline-offset:3px}
+.reading-page .prose .gloss-trigger {color:var(--link-ink)}
+.reading-page .prose .gloss > :is(.gloss-link,.gloss-trigger) {color:var(--link-ink);text-decoration:underline dotted var(--original-green) 1.5px;text-underline-offset:3px}
 /* Figures with their source underneath. */
-.prose figure {margin:2.4rem 0}
-.prose figure img {display:block;max-width:100%;height:auto;max-height:min(82vh,760px);margin:0 auto;border-radius:3px}
-.prose figcaption {margin-top:.75rem;color:var(--muted);font-size:.86em;line-height:1.5;text-align:center;text-wrap:balance}
-.prose figcaption a {color:var(--muted);text-decoration-color:var(--rule)}
+.reading-page .prose figure {margin:2.4rem 0}
+.reading-page .prose figure img {display:block;max-width:100%;height:auto;max-height:min(82vh,760px);margin:0 auto;border-radius:3px}
+.reading-page .prose figcaption {margin-top:.75rem;color:var(--muted);font-size:.86em;line-height:1.5;text-align:center;text-wrap:balance}
+.reading-page .prose figcaption a {color:var(--muted);text-decoration-color:var(--rule)}

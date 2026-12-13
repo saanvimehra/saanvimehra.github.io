@@ -19,6 +19,7 @@ FRUIT = [
     ('alphonso', 'Alphonso/ *Hapus*', 'stanford-essays', 19.58333, 61.78571),
     ('langra', 'Langra', 'lucky-13', 16.38889, 46.78571),
     ('safeda', 'Safeda', 'guthli', 84.72222, 32.32143),
+    ('kesar', 'Kesar', 'the-finitude-of-god', 54.58333, 41.07143),
 ]
 COLLECTIONS = ('Found', 'Made')
 VERSE = ('I see my life extending before me', 'like a mango tree,',
