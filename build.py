@@ -155,8 +155,10 @@ def inline(line, names, root=''):
         elif tok.startswith('**'):
             parts.append(f'<strong>{escape(tok[2:-2])}</strong>')
         else:
-            tag = 'em' if tok.startswith('*') else 'code'
-            parts.append(f'<{tag}>{escape(tok[1:-1])}</{tag}>')
+            if tok.startswith('*'):
+                parts.append(f'<em>{inline(tok[1:-1], names, root)}</em>')
+            else:
+                parts.append(f'<code>{escape(tok[1:-1])}</code>')
         end = match.end()
     return ''.join(parts) + escape(line[end:])
 
@@ -169,6 +171,10 @@ def markdown(body, names, root=''):
             continue
         if block == '---':
             blocks.append('<hr>')
+        elif (fig := re.match(r'^!\[([^\]\n]*)\]\((assets/[^\s)]+)\)$', lines[0])):
+            caption = '<br>'.join(inline(l, names, root) for l in lines[1:])
+            blocks.append(f'<figure><img src="{root}{escape(fig[2])}" alt="{escape(fig[1])}" loading="lazy" decoding="async">'
+                          + (f'<figcaption>{caption}</figcaption>' if caption else '') + '</figure>')
         elif block.startswith('> '):
             blocks.append('<blockquote>' + inline('\n'.join(l.removeprefix('> ') for l in lines), names, root) + '</blockquote>')
         elif all(l.startswith(('- ', '* ')) for l in lines):
@@ -260,21 +266,45 @@ def profile_html(note, names):
     return '<ul class="bio-list" role="list">' + ''.join(items) + '</ul>'
 
 
-def profile_copy(passage, names, reading):
-    html = markdown(passage, names)
-    glosses = {'धर्म': 'Dharma — In Hinduism, dharma signifies behaviours considered to be in accord with the order that makes life and the universe possible — duty, law, ethics, and right action.', 'कर्म': 'Karma — In Indian religions, karma is the concept of action, work, or deed and its effect on the future of an individual — the spiritual principle of cause and effect.', 'Advaita Vedantic': 'Advaita Vedanta — A Hindu non-dual philosophy meaning "not two". It teaches that the individual soul (Atman) and the ultimate absolute reality (Brahman) are identical.'}
-    for label, gloss in glosses.items():
-        title, definition = gloss.split(' — ', 1)
-        key = title.lower().replace(' ', '-') + '-' + reading
+# Hover cards. A [label](url) link whose label appears here opens a card with the
+# script, the name and a short definition. Native script is shown when it differs from the name.
+GLOSSARY = {
+    'धर्म': ('Dharma', 'धर्म', 'In Hinduism, dharma signifies behaviours considered to be in accord with the order that makes life and the universe possible — duty, law, ethics, and right action.'),
+    'कर्म': ('Karma', 'कर्म', 'In Indian religions, karma is the concept of action, work, or deed and its effect on the future of an individual — the spiritual principle of cause and effect.'),
+    'Advaita Vedantic': ('Advaita Vedanta', '', 'A Hindu non-dual philosophy meaning "not two". It teaches that the individual soul (Atman) and the ultimate absolute reality (Brahman) are identical.'),
+    'छान्दोग्य उपनिषद्': ('Chandogya Upanishad', 'छान्दोग्य उपनिषद्', 'One of the oldest Upanishads, belonging to the Sama Veda. Its sixth chapter records Uddalaka teaching his son through everyday demonstrations, among them the salt dissolved in water.'),
+    'Uddalaka': ('Uddalaka Aruni', 'उद्दालक आरुणि', 'A Vedic sage and teacher who appears in the Chandogya and Brihadaranyaka Upanishads, remembered for teaching through simple, repeatable demonstrations.'),
+    'Shvetaketu': ('Shvetaketu', 'श्वेतकेतु', 'Uddalaka’s son. He comes home after twelve years of study, proud of his learning, and his father sets out to show him what he has not yet understood.'),
+    'तत् त्वम् असि': ('Tat tvam asi', 'तत् त्वम् असि', '“You are that.” The great saying of the Chandogya Upanishad (6.8.7), repeated by Uddalaka to Shvetaketu, which identifies the self with the ultimate reality.'),
+    'महावाक्य': ('Mahāvākya', 'महावाक्य', '“Great sayings.” Four statements from the Upanishads, one drawn from each Veda, which Vedanta reads as declaring the identity of ātman and Brahman.'),
+    'वेदान्त': ('Vedānta', 'वेदान्त', '“The end of the Vedas.” The schools of Hindu philosophy built on the Upanishads, the Bhagavad Gita and the Brahma Sutras.'),
+    'ब्रह्मन्': ('Brahman', 'ब्रह्मन्', 'The ultimate reality in Hindu philosophy: the unchanging, infinite ground of everything that exists.'),
+    'आत्मन्': ('Ātman', 'आत्मन्', 'The self, the innermost essence of a person. In Advaita, ātman is identical with Brahman.'),
+    'अद्वैत': ('Advaita', 'अद्वैत', '“Not two.” The school of Vedanta, systematised by Adi Shankaracharya, which holds that ātman and Brahman are one and that the world of separate things is appearance.'),
+    'Geist': ('Geist', '', 'German for mind or spirit. For Hegel, the self-knowing activity of reason as it unfolds through individuals, communities and history.'),
+}
+
+
+def glossify(html, reading):
+    seen = {}
+    for label, (title, native, definition) in GLOSSARY.items():
         def card(match):
             url = match[1]
-            native = f'<span class="gloss-script" lang="sa">{label}</span>' if label != 'Advaita Vedantic' else ''
+            n = seen[label] = seen.get(label, -1) + 1
+            key = title.lower().replace(' ', '-') + '-' + reading + (f'-{n}' if n else '')
+            gloss = f'{title} — {definition}'
+            script = f'<span class="gloss-script" lang="sa">{native}</span>' if native else ''
             return (f'<span class="gloss"><a class="gloss-link" href="{url}" title="{escape(gloss)}">{label}</a>'
                     f'<span class="gloss-card" id="gloss-{key}" role="group" aria-label="{title}" hidden>'
-                    f'<span class="gloss-heading">{native}<strong>{title}</strong></span>'
+                    f'<span class="gloss-heading">{script}<strong>{title}</strong></span>'
                     f'<span class="gloss-definition">{escape(definition)}</span>'
                     f'<a href="{url}">Read more about {title} ↗</a></span></span>')
-        html = re.sub(r'<a href="([^"]+)">' + re.escape(label) + r'</a>', card, html)
+        html = re.sub(r'<a href="([^"]+)">' + re.escape(escape(label)) + r'</a>', card, html)
+    return html
+
+
+def profile_copy(passage, names, reading):
+    html = glossify(markdown(passage, names), reading)
     return html.replace('My favourite colour is green.', '<span class="favourite-green">My favourite colour is green.</span>')
 
 
@@ -300,7 +330,7 @@ def piece_page(note, names, credits):
         extras = '<link rel="stylesheet" href="../assets/character-sheet.css?v=folio2">'
         body = character_sheet(afterword=f'<div class="type-story prose">{body}</div>')
     else:
-        body = f'<div class="prose">{body}</div>'
+        body = f'<div class="prose">{glossify(body, "piece")}</div>'
     date = f'<p class="folio">{escape(note.date_label)}</p>' if note.date_label else ''
     main = (f'<article class="{article_class}"><header>'
             f'<a class="back-link" href="../index.html#{collection.lower()}">← {collection}</a>'
@@ -371,7 +401,7 @@ def agent_pages(notes, entries, names):
         def md_link(match):
             key, label = wiki_parts(match[1])
             return f'[{label}]({root}{names[key.casefold()].source_page}.md)'
-        text = WIKI.sub(md_link, note.passages[0].strip())
+        text = WIKI.sub(md_link, note.passages[0].strip()).replace('](assets/', f']({root}assets/')
         if note.slug == 'guthli':
             text += f'\n\n[Character sheet]({root}{note.url}#workshop) · [Download Guthli 1.0]({root}assets/Guthli-1.0.zip)'
         return text
