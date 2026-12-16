@@ -2,11 +2,11 @@
 
 Poetry
 
-I think the most fundamental thing about me is that I’m a trier. I just try, try, and try.
+I was first exposed to Shiv Mangal Singh Suman ji’s poems as an ICSE student and have since been deeply moved by how they advocate for such a simple, stoic life — one built through fortitude and integrity. They were so deeply meaningful to read as a 15-year-old, and even more so when one is at a critical juncture and contemplating what next.
 
-Somewhere in my head, Shiv Mangal Singh Suman sits next to Anthony Bourdain. I can quite easily imagine Bourdain saying *चलना हमारा काम है*. Our work is to walk.
+I suppose it is never really about that. At the end, after accounting for all random variables, all that matters and would have mattered is that we *moved*.
 
-For all his stoicism, Suman repeats that line seven times in one poem. I like to think he needed the reminder as often as I do.
+We must move. We must remember what matters.
 
 ## वरदान माँगूँगा नहीं
 
