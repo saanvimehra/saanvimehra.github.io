@@ -34,148 +34,16 @@ I'm drawn to spirituality, Hinduism, and consciousness (which is oddly in line w
 
 ## Found
 
-- [The Finitude of God](notes/the-finitude-of-god.html) · [Markdown](notes/the-finitude-of-god.html.md)
 - [For Those Who Try](notes/suman.html) · [Markdown](notes/suman.html.md)
-
-## The Finitude of God
-
-- In the sixth chapter of the [छान्दोग्य उपनिषद्](https://en.wikipedia.org/wiki/Chandogya_Upanishad), [Uddalaka](https://en.wikipedia.org/wiki/Uddalaka_Aruni) asks his son [Shvetaketu](https://en.wikipedia.org/wiki/Shvetaketu) to leave a lump of salt in water overnight. The following morning, he asks for the salt back. Shvetaketu searches for it unsuccessfully. His father then has him taste the water from different parts of the vessel, each of which is, of course, salty.
-- I am particularly fond of the fact that Uddalaka chooses to demonstrate an idea as ambitious as the nature of ultimate reality through something that can be reproduced so simply. The experiment culminates in [तत् त्वम् असि](https://en.wikipedia.org/wiki/Tat_Tvam_Asi) (you are that), one of the four [महावाक्य](https://en.wikipedia.org/wiki/Mah%C4%81v%C4%81kyas) of [वेदान्त](https://en.wikipedia.org/wiki/Vedanta).
-- I have come to understand much of my own relationship with Hinduism through the implications of this little experiment. If my consciousness belongs to the very reality I am trying to comprehend, there is something quite peculiar about the act of introspection. A small inquiry into the nature of my own existence becomes, potentially, an inquiry into the nature of existence itself.
-- Among the Western philosophers I have read on the subject, I have a particular affection for [Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel). If God is truly infinite, what could possibly sit outside God? Even the act of contemplating the divine would have to occur within the divine.
-
-![An old, white-bearded figure crouches inside a blazing sun, reaching down through dark clouds to measure the void with a pair of golden compasses](assets/finitude/ancient-of-days.webp)
-William Blake, *The Ancient of Days*, frontispiece to *Europe a Prophecy*, 1794. Relief etching with watercolour.
-[Wikipedia](https://en.wikipedia.org/wiki/The_Ancient_of_Days)
-
-- Follow that thought a little further and the emergence of consciousness takes on an extraordinary significance. The universe has produced, within itself, the faculties necessary to inquire into its own nature.
-- Hegel's conception of [Geist](https://en.wikipedia.org/wiki/Geist) (usually translated as Spirit) gives this capacity a collective and historical dimension. Much of human history can then be read as an elaborate exercise in self-knowledge. Our art, institutions, philosophical enquiries and evolving conceptions of freedom all become implicated in the Absolute's understanding of itself. There is something rather wonderful about reading philosophy under these assumptions. The activity you are engaged in belongs to the phenomenon you are trying to explain.
-- Curiously, Hegel opens his *[Phenomenology of Spirit](https://en.wikipedia.org/wiki/The_Phenomenology_of_Spirit)* with a little experiment of his own, involving a flower. The bud gives way to the blossom, which subsequently gives way to the fruit. Each successive form appears to contradict the previous one, yet the life of the plant depends on the necessity of each.
-- For Hegel, a sufficiently complete understanding of the fruit would have to include the history of its becoming. He extends this intuition to the Absolute itself, which acquires concrete reality through the entirety of its development.
-- I quite like reading this passage alongside Uddalaka's experiment. The Indian teacher is concerned with an identity that persists through a change in appearance. The German philosopher is concerned with an identity whose development belongs to its very constitution. There is an entire philosophical dispute contained in these two wonderfully ordinary objects. How much of a thing's history is constitutive of what it is?
-- Aakash Singh Rathore and Rimina Mohapatra have written extensively about Hegel's preoccupation with Indian philosophy in *Hegel's India*. The volume of his writing on India is itself remarkable (approximately 80,000 words), particularly given his insistence on situating Indian philosophy in the infancy of Spirit.
-
-![Krishna in his universal form, with rows of many-coloured heads and a great fan of arms holding weapons and lotuses, against a green ground](assets/finitude/vishvarupa.webp)
-*Krishna Vishvarupa*, Bilaspur, Himachal Pradesh, c. 1740. Krishna reveals his universal form to Arjuna in the eleventh chapter of the Bhagavad Gita.
-[National Museum of Asian Art, Smithsonian](https://asia.si.edu/object/S2018.1.3/)
-
-- His engagement with [ब्रह्मन्](https://en.wikipedia.org/wiki/Brahman) brings out a genuine difficulty within his own metaphysics. [अद्वैत](https://en.wikipedia.org/wiki/Advaita_Vedanta) locates the identity between [आत्मन्](https://en.wikipedia.org/wiki/%C4%80tman_%28Hinduism%29) and ब्रह्मन् beyond the contingencies of time.
-- The individual can spend an entire lifetime arriving at a recognition of something eternally true. Hegel seems to require considerably more of the intervening lifetime. The experience of separation, the encounter with otherness and the gradual acquisition of freedom all contribute to the actuality of Spirit.
-- Rathore and Mohapatra's suggestion that Indian philosophy constituted a kind of “nagging twin” to Hegel's system is especially interesting in light of this. A philosopher whose method depended so heavily on the productive character of contradiction had encountered a remarkably sophisticated account of reality in which ultimate unity was already given.
-- I occasionally wonder how much of the distance between these traditions can be attributed to their respective intuitions about time. If ब्रह्मन् is eternal and already complete, what metaphysical significance can we assign to the moment in which someone comes to know it? Conversely, if the Absolute requires a process of becoming, in what sense was it ever absolute?
-- I find both positions immensely attractive and occasionally difficult to reconcile with my own experience of being Hindu. It also makes “pagan” seem like a remarkably low-resolution word for a philosophical tradition occupied with problems of self-reference, the ontological status of time and the limits of subject-object duality.
-- I am particularly taken with the possibility that there might be things the infinite can only learn by being finite.
-
-## Guthli
-
-A *guthli* (गुठली) is the hard stone inside a fruit. In this typeface it became the dot above the **i** in Saanvi.
-
-Guthli borrows a motion from the curved strokes in गुठली. The stroke carries weight into a bend and comes out lighter. The lower loop of the **g** turns back to the left. The **t** has a smaller turn at its foot.
-
-The **g** has a small eye above a wide lower loop. It takes up less room than the open **g** in the alternate cut.
-
-Guthli is a custom cut of [Josh Puckett’s Allo](https://github.com/joshpuckett/allo), which also credits the Inter Project. The **a**, **e**, **g**, **m**, **p**, **r** and **t** have their own drawings. The other letters build on Allo’s outlines. Both cuts have a serif slider. At its lowest setting you can still see a small foot on the **r**. The download includes the fonts and the editable build recipe.
-
-Guthli 1.0 sets the type across this website. The download includes both Guthli and Guthli Open.
-
-[Character sheet](notes/guthli.html#workshop) · [Download Guthli 1.0](assets/Guthli-1.0.zip)
-
-## Lucky #13
-
-On Trayodashi, the 13th day of the lunar cycle, my family fasts.
-
-I did not grow up thinking of it as some grand act of repentance or sacrifice. You interrupted your normal appetite for a day to keep your attention from drifting while something inside the world rearranged itself. It is an observance that asks, very quietly, that you take notice.
-
-13, in the tradition I was raised in, is a liminal number. It marks the gap between one settled state and the next. A story unfinished, whose conclusion depends entirely on the writer to act out.
-
-That is roughly the shape of the problem I am joining Natural to work on.
-
-Across most of human history, there have been two constraints that seem to sit underneath nearly everything else: time and money. Trace almost any other constraint patiently enough and it begins to resolve into one of them. Hunger is time-to-harvest plus money-to-buy; distance is time-to-traverse plus money-to-ship. Love, if you are willing to be briefly and unfairly unsentimental about it, has at least something to do with whose time you spend and whose bills you split.
-
-Of the two, time has usually been the binding one. The world had a hard cap on productive human hours, set by population, skill, attention, and coordination, and money was often the way we redistributed access to that cap. You bought someone else’s hours, or you bought back some of your own.
-
-However, agents change the shape of that constraint. We’re beginning to face the strange possibility of a vertically skilled, tireless workforce of billions, acting in parallel, completing tasks that used to require a calendar, a team, and a fairly tolerant project manager. Time, in the narrow economic sense at least, is becoming infinite. Which is the same thing as saying it is about to be repriced to roughly zero.
-
-That leaves money as the only constraint that survives, the only interface these bodiless agents have with the physical world, or to the parts of the virtual world locked behind a paywall, an API key, or a bank rail. Whatever agents come to treat as a store of value becomes the last roadblock between us and a fully autonomous economy. That, as far as I can tell, is the most valuable problem in the world to work on right now (or at least the most interesting one to me).
-
-I’ve been circling this problem from different angles for a few years without realising it was the same one. Growing up in India during the UPI revolution made payment rails feel almost emotional to me, because when they work, they change what small merchants, families, and businesses can be audacious about. Later, stablecoins sharpened the same instinct from the other direction. In my work around crypto payments, I saw value move instantly across borders, wallets, and platforms, while often carrying very little context about the actor behind it. The last year of working on debt, credit scores, and identity taught me the importance of memory: how someone becomes known to a system, how trust accrues, and how risk is priced against history rather than a single transaction.
-
-I am of the belief that systems like this are not ultimately bottlenecked by infrastructure, but rather, by epistemics. An economy only functions if the actors inside it can operate from convergent assumptions about incentives, adversarial behaviour, and truth. Any platform intermediating trust between autonomous actors inherits, inevitably, the priors, judgment quality, and internal coherence of the team designing it.
-
-So now, there remains a single pertinent question: who should we, as society, trust to reason precisely enough to build the substrate underneath it?
-
-In my search for this answer on the investing side, I came across Natural. Tucked among all the brilliant content on their blog was an essay by Eric Jubber, called [The team I want to have dinner with](https://www.natural.com/blog/why-eric-joined-natural). I read it once, then twice. With a quiet specificity, it spoke to the fact that the people you choose to build with are not incidental to the work, they are part of the work. I closed the tab knowing I would regret it if I didn’t reach out.
-
-A few days later, I had my first call with Kahlil. I expected, I think, some version of a company conversation: market, role, timing, what they were building, what I had done. We covered some of that, but the part that stayed with me was much simpler. It became a conversation about values almost immediately. Values in-practice, instead of a poster-on-the-wall narration of them. By the end of it, I had two more conversations booked for the same day, with Walt and Eric. That cadence is its own data.
-
-There is a small puzzle the economist Thomas Schelling once posed: suppose you and a stranger are told to meet in New York tomorrow. You cannot communicate, and you both win if you pick the same place and the same time. Where do you go? Most people, independently, say Grand Central, at noon. Nothing about that answer is obvious, because it only becomes apparent once both of you are reasoning from the same shared context.
-
-Schelling called it a focal point. Teams have them too. On the strong ones, the focal point is so well-worn that nobody bothers to name it out loud anymore. Natural had a complete intersection set of these focal points—I could feel it before I even started.
-
-My work trial made the convergence visible in close detail. I can best describe it as being dropped in medias res into a conversation already underway and trusted to find my footing. The moment that stayed with me was a walk back to the office with Kendall. He asked, almost in passing, how to think about risk in a world where the actor on the other side is not statically defined. I gave him the answer I thought I had, and he gently pressed on it to extract more. I pushed back. He pushed again. By the time we reached the door we had both revised our positions multiple times, and arrived at a sum greater than its parts. This Socratic approach to engineering, but broadly, to every other aspect of building a company, is the most remarkable quality the team possesses, and the rarest to come by.
-
-The conviction in our shared central thesis was already load-bearing in the room. I had spent a year arriving at it from the outside; they had spent a year arriving at it from the inside. Now, we meet in the middle.
-
-I am joining Natural as the 13th employee to work on agent identity, observability, and credit.
-
-Thirteen, as I said, is a threshold number. Early enough that the category is still being defined, late enough that the need is no longer theoretical, strange enough that the most interesting questions have not yet been flattened into obvious answers.
-
-The fast is on! I’m paying attention. If you are as well, we’d love to have you join us at [/careers](https://natural.com/careers).
-
-[Originally published at Natural](https://www.natural.com/blog/why-saanvi-joined-natural)
-
-## College Essays I Never Got To Send In
-
-**The Stanford community is deeply curious and driven to learn in and out of the classroom. Reflect on an idea or experience that makes you genuinely excited about learning. (100 word min, 250 word max)**
-
-"That looks like a chicken nugget!"
-
-Words one doesn't want to hear when their thumb is the object being referred to.
-
-This mundane third-grader banter sparked an intense fascination on the unlikeliest of subjects - thumbs. In fact, it became the first thing I noticed on meeting someone new. The fingers seemed to fade away into oblivion.
-
-This newfound interest led me to take notice of how different people used their thumbs. While helping my nanny file for some bank papers, I realized that stamping her thumb was her official signature. The magnitude of the thumb's significance for the vast majority of the Indian population sank in then.
-
-Again, helping her set up her brand new mobile phone made me realize that she didn't quite understand how to type, but she quickly mastered playing songs and making calls with her thumbs.
-
-We give too much importance to our fingers. It is the thumbs that drive technological revolutions.
-
-Technology is an enabler - an uplifter - for billions.
-
-And while working at the cutting edge of technology has its own charm, even technologically simplistic solutions can revolutionize any field they are applied to - helping developing countries leapfrog physical infrastructure deficiencies, especially in remote areas.
-
-I have tried to devote my academic career to not simply learn about technology, but to equip myself with the skills necessary to make it accessible. Through my Mobile Apps facilitating Down Syndrome Detection and VidyaDaan (Book Donation), I've attempted to not just engineer innovative solutions - but solutions that simultaneously simplify and amplify technology for solving global challenges.
-
-My true calling lies in developing technology that expands the frontiers of humankind by making scientific advancements universally available. I hope to take technology from fingers (representative of literacy, demanding complexity and more advanced machines such as laptops) to thumbs (simple, sans-bells and whistles solutions). That is the true essence of 'technology for the masses' for me.
-
----
-
-**Virtually all of Stanford's undergraduates live on campus. Write a note to your future roommate that reveals something about you or that will help your roommate – and us – get to know you better.**
-
-Hi :)
-
-I know this is an extremely polarizing, political first question, but - what do you think of cilantro?
-
-Let me begin describing my relationship with this holy green ($).
-
-Truth be told, I'm perplexed every time someone aware of my culinary prowess asks me to prepare "Indian food". To dilute the vibrancy of over 30,000 different types of cuisines by grouping them all under a single, banal umbrella term is… *scandalized dramatic gasp*. On top of that, no two provinces prepare the same dish in the same manner. The possibilities, flavors, spices, zest - all of it is exhilarating.
-
-The single unifying factor in this ever-evolving, vivacious food scene is the consideration of Cilantro as the all-star. From tangy chutneys to divine chaats, rich pulaos to delectable curries, all bow down to the supreme commander of the Great Indian Kitchen. Not only does Cilantro impart a distinct nuance and freshness of its own, but it also enhances the flavor of every other ingredient in the dish - ensuring that one single bite makes you feel happy in a million different ways.
-
-I apologize for the disappointment, but your roommate officially strives to be a dhaniya typa kid.
-
-Wait! Let me justify myself. I believe that intelligent people with a drive to learn are awe-inspiring. Truly. But, people who not only pave a way for themselves, but bring out the best in each person surrounding them - they are the torch-bearers of our future.
-
-Here's to a future full of Cilantro and Cilantro people.
-
-xxx
-Saanvi
+- [The Finitude of God](notes/the-finitude-of-god.html) · [Markdown](notes/the-finitude-of-god.html.md)
 
 ## For Those Who Try
 
-I was first exposed to Shiv Mangal Singh Suman ji’s poems as an ICSE student and have since been deeply moved by how they advocate for such a simple, stoic life — one built through fortitude and integrity. They were so deeply meaningful to read as a 15-year-old, and even more so when one is at a critical juncture and contemplating what next.
+I first read Shiv Mangal Singh Suman ji’s poems as a fifteen-year-old ICSE student. What moved me then was the simplicity of the life he advocated, a stoic one built on fortitude and integrity.
 
-I suppose it is never really about that. At the end, after accounting for all random variables, all that matters and would have mattered is that we *moved*.
+They mean even more to me now, at a point in my life when I spend a good deal of time wondering, *what next?*
+
+I suppose it was never really about what came next. In the end, after accounting for all the random variables, all that will have mattered is that we *moved*.
 
 We must move. We must remember what matters.
 
@@ -417,6 +285,140 @@ We must move. We must remember what matters.
 आकुल उड़ान में विघ्न न डालो।
 
 [हिन्दवी ↗](https://www.hindwi.org/kavita/hum-panchhi-unmukt-gagan-ke-shivmangal-singh-suman-kavita)
+
+## The Finitude of God
+
+- In the sixth chapter of the [छान्दोग्य उपनिषद्](https://en.wikipedia.org/wiki/Chandogya_Upanishad), [Uddalaka](https://en.wikipedia.org/wiki/Uddalaka_Aruni) asks his son [Shvetaketu](https://en.wikipedia.org/wiki/Shvetaketu) to leave a lump of salt in water overnight. The following morning, he asks for the salt back. Shvetaketu searches for it unsuccessfully. His father then has him taste the water from different parts of the vessel, each of which is, of course, salty.
+- I am particularly fond of the fact that Uddalaka chooses to demonstrate an idea as ambitious as the nature of ultimate reality through something that can be reproduced so simply. The experiment culminates in [तत् त्वम् असि](https://en.wikipedia.org/wiki/Tat_Tvam_Asi) (you are that), one of the four [महावाक्य](https://en.wikipedia.org/wiki/Mah%C4%81v%C4%81kyas) of [वेदान्त](https://en.wikipedia.org/wiki/Vedanta).
+- I have come to understand much of my own relationship with Hinduism through the implications of this little experiment. If my consciousness belongs to the very reality I am trying to comprehend, there is something quite peculiar about the act of introspection. A small inquiry into the nature of my own existence becomes, potentially, an inquiry into the nature of existence itself.
+- Among the Western philosophers I have read on the subject, I have a particular affection for [Hegel](https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel). If God is truly infinite, what could possibly sit outside God? Even the act of contemplating the divine would have to occur within the divine.
+
+![An old, white-bearded figure crouches inside a blazing sun, reaching down through dark clouds to measure the void with a pair of golden compasses](assets/finitude/ancient-of-days.webp)
+William Blake, *The Ancient of Days*, frontispiece to *Europe a Prophecy*, 1794. Relief etching with watercolour.
+[Wikipedia](https://en.wikipedia.org/wiki/The_Ancient_of_Days)
+
+- Follow that thought a little further and the emergence of consciousness takes on an extraordinary significance. The universe has produced, within itself, the faculties necessary to inquire into its own nature.
+- Hegel's conception of [Geist](https://en.wikipedia.org/wiki/Geist) (usually translated as Spirit) gives this capacity a collective and historical dimension. Much of human history can then be read as an elaborate exercise in self-knowledge. Our art, institutions, philosophical enquiries and evolving conceptions of freedom all become implicated in the Absolute's understanding of itself. There is something rather wonderful about reading philosophy under these assumptions. The activity you are engaged in belongs to the phenomenon you are trying to explain.
+- Curiously, Hegel opens his *[Phenomenology of Spirit](https://en.wikipedia.org/wiki/The_Phenomenology_of_Spirit)* with a little experiment of his own, involving a flower. The bud gives way to the blossom, which subsequently gives way to the fruit. Each successive form appears to contradict the previous one, yet the life of the plant depends on the necessity of each.
+- For Hegel, a sufficiently complete understanding of the fruit would have to include the history of its becoming. He extends this intuition to the Absolute itself, which acquires concrete reality through the entirety of its development.
+- I quite like reading this passage alongside Uddalaka's experiment. The Indian teacher is concerned with an identity that persists through a change in appearance. The German philosopher is concerned with an identity whose development belongs to its very constitution. There is an entire philosophical dispute contained in these two wonderfully ordinary objects. How much of a thing's history is constitutive of what it is?
+- Aakash Singh Rathore and Rimina Mohapatra have written extensively about Hegel's preoccupation with Indian philosophy in *Hegel's India*. The volume of his writing on India is itself remarkable (approximately 80,000 words), particularly given his insistence on situating Indian philosophy in the infancy of Spirit.
+
+![Krishna in his universal form, with rows of many-coloured heads and a great fan of arms holding weapons and lotuses, against a green ground](assets/finitude/vishvarupa.webp)
+*Krishna Vishvarupa*, Bilaspur, Himachal Pradesh, c. 1740. Krishna reveals his universal form to Arjuna in the eleventh chapter of the Bhagavad Gita.
+[National Museum of Asian Art, Smithsonian](https://asia.si.edu/object/S2018.1.3/)
+
+- His engagement with [ब्रह्मन्](https://en.wikipedia.org/wiki/Brahman) brings out a genuine difficulty within his own metaphysics. [अद्वैत](https://en.wikipedia.org/wiki/Advaita_Vedanta) locates the identity between [आत्मन्](https://en.wikipedia.org/wiki/%C4%80tman_%28Hinduism%29) and ब्रह्मन् beyond the contingencies of time.
+- The individual can spend an entire lifetime arriving at a recognition of something eternally true. Hegel seems to require considerably more of the intervening lifetime. The experience of separation, the encounter with otherness and the gradual acquisition of freedom all contribute to the actuality of Spirit.
+- Rathore and Mohapatra's suggestion that Indian philosophy constituted a kind of “nagging twin” to Hegel's system is especially interesting in light of this. A philosopher whose method depended so heavily on the productive character of contradiction had encountered a remarkably sophisticated account of reality in which ultimate unity was already given.
+- I occasionally wonder how much of the distance between these traditions can be attributed to their respective intuitions about time. If ब्रह्मन् is eternal and already complete, what metaphysical significance can we assign to the moment in which someone comes to know it? Conversely, if the Absolute requires a process of becoming, in what sense was it ever absolute?
+- I find both positions immensely attractive and occasionally difficult to reconcile with my own experience of being Hindu. It also makes “pagan” seem like a remarkably low-resolution word for a philosophical tradition occupied with problems of self-reference, the ontological status of time and the limits of subject-object duality.
+- I am particularly taken with the possibility that there might be things the infinite can only learn by being finite.
+
+## Guthli
+
+A *guthli* (गुठली) is the hard stone inside a fruit. In this typeface it became the dot above the **i** in Saanvi.
+
+Guthli borrows a motion from the curved strokes in गुठली. The stroke carries weight into a bend and comes out lighter. The lower loop of the **g** turns back to the left. The **t** has a smaller turn at its foot.
+
+The **g** has a small eye above a wide lower loop. It takes up less room than the open **g** in the alternate cut.
+
+Guthli is a custom cut of [Josh Puckett’s Allo](https://github.com/joshpuckett/allo), which also credits the Inter Project. The **a**, **e**, **g**, **m**, **p**, **r** and **t** have their own drawings. The other letters build on Allo’s outlines. Both cuts have a serif slider. At its lowest setting you can still see a small foot on the **r**. The download includes the fonts and the editable build recipe.
+
+Guthli 1.0 sets the type across this website. The download includes both Guthli and Guthli Open.
+
+[Character sheet](notes/guthli.html#workshop) · [Download Guthli 1.0](assets/Guthli-1.0.zip)
+
+## Lucky #13
+
+On Trayodashi, the 13th day of the lunar cycle, my family fasts.
+
+I did not grow up thinking of it as some grand act of repentance or sacrifice. You interrupted your normal appetite for a day to keep your attention from drifting while something inside the world rearranged itself. It is an observance that asks, very quietly, that you take notice.
+
+13, in the tradition I was raised in, is a liminal number. It marks the gap between one settled state and the next. A story unfinished, whose conclusion depends entirely on the writer to act out.
+
+That is roughly the shape of the problem I am joining Natural to work on.
+
+Across most of human history, there have been two constraints that seem to sit underneath nearly everything else: time and money. Trace almost any other constraint patiently enough and it begins to resolve into one of them. Hunger is time-to-harvest plus money-to-buy; distance is time-to-traverse plus money-to-ship. Love, if you are willing to be briefly and unfairly unsentimental about it, has at least something to do with whose time you spend and whose bills you split.
+
+Of the two, time has usually been the binding one. The world had a hard cap on productive human hours, set by population, skill, attention, and coordination, and money was often the way we redistributed access to that cap. You bought someone else’s hours, or you bought back some of your own.
+
+However, agents change the shape of that constraint. We’re beginning to face the strange possibility of a vertically skilled, tireless workforce of billions, acting in parallel, completing tasks that used to require a calendar, a team, and a fairly tolerant project manager. Time, in the narrow economic sense at least, is becoming infinite. Which is the same thing as saying it is about to be repriced to roughly zero.
+
+That leaves money as the only constraint that survives, the only interface these bodiless agents have with the physical world, or to the parts of the virtual world locked behind a paywall, an API key, or a bank rail. Whatever agents come to treat as a store of value becomes the last roadblock between us and a fully autonomous economy. That, as far as I can tell, is the most valuable problem in the world to work on right now (or at least the most interesting one to me).
+
+I’ve been circling this problem from different angles for a few years without realising it was the same one. Growing up in India during the UPI revolution made payment rails feel almost emotional to me, because when they work, they change what small merchants, families, and businesses can be audacious about. Later, stablecoins sharpened the same instinct from the other direction. In my work around crypto payments, I saw value move instantly across borders, wallets, and platforms, while often carrying very little context about the actor behind it. The last year of working on debt, credit scores, and identity taught me the importance of memory: how someone becomes known to a system, how trust accrues, and how risk is priced against history rather than a single transaction.
+
+I am of the belief that systems like this are not ultimately bottlenecked by infrastructure, but rather, by epistemics. An economy only functions if the actors inside it can operate from convergent assumptions about incentives, adversarial behaviour, and truth. Any platform intermediating trust between autonomous actors inherits, inevitably, the priors, judgment quality, and internal coherence of the team designing it.
+
+So now, there remains a single pertinent question: who should we, as society, trust to reason precisely enough to build the substrate underneath it?
+
+In my search for this answer on the investing side, I came across Natural. Tucked among all the brilliant content on their blog was an essay by Eric Jubber, called [The team I want to have dinner with](https://www.natural.com/blog/why-eric-joined-natural). I read it once, then twice. With a quiet specificity, it spoke to the fact that the people you choose to build with are not incidental to the work, they are part of the work. I closed the tab knowing I would regret it if I didn’t reach out.
+
+A few days later, I had my first call with Kahlil. I expected, I think, some version of a company conversation: market, role, timing, what they were building, what I had done. We covered some of that, but the part that stayed with me was much simpler. It became a conversation about values almost immediately. Values in-practice, instead of a poster-on-the-wall narration of them. By the end of it, I had two more conversations booked for the same day, with Walt and Eric. That cadence is its own data.
+
+There is a small puzzle the economist Thomas Schelling once posed: suppose you and a stranger are told to meet in New York tomorrow. You cannot communicate, and you both win if you pick the same place and the same time. Where do you go? Most people, independently, say Grand Central, at noon. Nothing about that answer is obvious, because it only becomes apparent once both of you are reasoning from the same shared context.
+
+Schelling called it a focal point. Teams have them too. On the strong ones, the focal point is so well-worn that nobody bothers to name it out loud anymore. Natural had a complete intersection set of these focal points—I could feel it before I even started.
+
+My work trial made the convergence visible in close detail. I can best describe it as being dropped in medias res into a conversation already underway and trusted to find my footing. The moment that stayed with me was a walk back to the office with Kendall. He asked, almost in passing, how to think about risk in a world where the actor on the other side is not statically defined. I gave him the answer I thought I had, and he gently pressed on it to extract more. I pushed back. He pushed again. By the time we reached the door we had both revised our positions multiple times, and arrived at a sum greater than its parts. This Socratic approach to engineering, but broadly, to every other aspect of building a company, is the most remarkable quality the team possesses, and the rarest to come by.
+
+The conviction in our shared central thesis was already load-bearing in the room. I had spent a year arriving at it from the outside; they had spent a year arriving at it from the inside. Now, we meet in the middle.
+
+I am joining Natural as the 13th employee to work on agent identity, observability, and credit.
+
+Thirteen, as I said, is a threshold number. Early enough that the category is still being defined, late enough that the need is no longer theoretical, strange enough that the most interesting questions have not yet been flattened into obvious answers.
+
+The fast is on! I’m paying attention. If you are as well, we’d love to have you join us at [/careers](https://natural.com/careers).
+
+[Originally published at Natural](https://www.natural.com/blog/why-saanvi-joined-natural)
+
+## College Essays I Never Got To Send In
+
+**The Stanford community is deeply curious and driven to learn in and out of the classroom. Reflect on an idea or experience that makes you genuinely excited about learning. (100 word min, 250 word max)**
+
+"That looks like a chicken nugget!"
+
+Words one doesn't want to hear when their thumb is the object being referred to.
+
+This mundane third-grader banter sparked an intense fascination on the unlikeliest of subjects - thumbs. In fact, it became the first thing I noticed on meeting someone new. The fingers seemed to fade away into oblivion.
+
+This newfound interest led me to take notice of how different people used their thumbs. While helping my nanny file for some bank papers, I realized that stamping her thumb was her official signature. The magnitude of the thumb's significance for the vast majority of the Indian population sank in then.
+
+Again, helping her set up her brand new mobile phone made me realize that she didn't quite understand how to type, but she quickly mastered playing songs and making calls with her thumbs.
+
+We give too much importance to our fingers. It is the thumbs that drive technological revolutions.
+
+Technology is an enabler - an uplifter - for billions.
+
+And while working at the cutting edge of technology has its own charm, even technologically simplistic solutions can revolutionize any field they are applied to - helping developing countries leapfrog physical infrastructure deficiencies, especially in remote areas.
+
+I have tried to devote my academic career to not simply learn about technology, but to equip myself with the skills necessary to make it accessible. Through my Mobile Apps facilitating Down Syndrome Detection and VidyaDaan (Book Donation), I've attempted to not just engineer innovative solutions - but solutions that simultaneously simplify and amplify technology for solving global challenges.
+
+My true calling lies in developing technology that expands the frontiers of humankind by making scientific advancements universally available. I hope to take technology from fingers (representative of literacy, demanding complexity and more advanced machines such as laptops) to thumbs (simple, sans-bells and whistles solutions). That is the true essence of 'technology for the masses' for me.
+
+---
+
+**Virtually all of Stanford's undergraduates live on campus. Write a note to your future roommate that reveals something about you or that will help your roommate – and us – get to know you better.**
+
+Hi :)
+
+I know this is an extremely polarizing, political first question, but - what do you think of cilantro?
+
+Let me begin describing my relationship with this holy green ($).
+
+Truth be told, I'm perplexed every time someone aware of my culinary prowess asks me to prepare "Indian food". To dilute the vibrancy of over 30,000 different types of cuisines by grouping them all under a single, banal umbrella term is… *scandalized dramatic gasp*. On top of that, no two provinces prepare the same dish in the same manner. The possibilities, flavors, spices, zest - all of it is exhilarating.
+
+The single unifying factor in this ever-evolving, vivacious food scene is the consideration of Cilantro as the all-star. From tangy chutneys to divine chaats, rich pulaos to delectable curries, all bow down to the supreme commander of the Great Indian Kitchen. Not only does Cilantro impart a distinct nuance and freshness of its own, but it also enhances the flavor of every other ingredient in the dish - ensuring that one single bite makes you feel happy in a million different ways.
+
+I apologize for the disappointment, but your roommate officially strives to be a dhaniya typa kid.
+
+Wait! Let me justify myself. I believe that intelligent people with a drive to learn are awe-inspiring. Truly. But, people who not only pave a way for themselves, but bring out the best in each person surrounding them - they are the torch-bearers of our future.
+
+Here's to a future full of Cilantro and Cilantro people.
+
+xxx
+Saanvi
 
 ## Mango squeeze
 

@@ -35,6 +35,12 @@ function makeVine(canopy, onBrush) {
   stem('langra','western',.76,[129,248,118,245,118,262],1);
   stem('kesar','leader',.86,[377,210,395,208,393,230],1.1);
   const fruitLinks=new Map([...canopy.querySelectorAll('[data-stem]')].map(a=>[a.dataset.stem,a]));
+  for (const [name, link] of fruitLinks) {
+    if (!link.dataset.branch) continue;
+    const [parent, t, x, y] = link.dataset.branch.split(' ');
+    const [bx, by] = at(byName.get(parent), Number(t));
+    stem(name, parent, Number(t), [bx, by + 10, Number(x), y - 15, Number(x), Number(y)], 1);
+  }
   function cluster(n,t,count,angle,length) {
     const base=at(n,t);
     for(let i=0;i<count;i++){

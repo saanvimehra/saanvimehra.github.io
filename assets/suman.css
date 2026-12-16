@@ -29,3 +29,5 @@
 .bilingual .parallel {display:block;margin-bottom:.75rem}
 .parallel [lang=en] {display:block;color:var(--link-ink);font:1.08rem/1.45 var(--sans)}
 .suman .preface {font-family:var(--sans);margin-bottom:1.8rem}
+.suman h1 {margin-bottom:.45rem}
+.suman .folio {font:1rem var(--sans);margin-bottom:1.8rem}

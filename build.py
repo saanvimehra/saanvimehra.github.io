@@ -2,6 +2,7 @@
 """Render the garden. An optional Obsidian vault supplies explicitly published notes."""
 import argparse
 import calendar
+from datetime import date as calendar_date
 import json
 import re
 import subprocess
@@ -21,6 +22,14 @@ FRUIT = [
     ('safeda', 'Safeda', 'guthli', 84.72222, 32.32143),
     ('kesar', 'Kesar', 'the-finitude-of-god', 54.58333, 41.07143),
 ]
+# Additional fruit hang from these branches in the drawing's 720 × 560 coordinates.
+BRANCHES = [
+    ('lower-right', .62, 475, 402), ('upper-left', .82, 240, 203),
+    ('crest', .80, 462, 100), ('right', .69, 502, 294),
+    ('left', .51, 238, 374), ('upper-tip', .95, 147, 150),
+    ('east-tip', .77, 581, 390), ('leader', .34, 342, 321),
+]
+CULTIVARS = ['chausa', 'dasheri', 'alphonso', 'langra', 'safeda', 'kesar']
 COLLECTIONS = ('Found', 'Made')
 VERSE = ('I see my life extending before me', 'like a mango tree,',
          'and I plan to make the most Frooti out of it.')
@@ -96,6 +105,8 @@ def read_notes(vault=None):
     else:
         inputs = [p for folder in ('essays', 'notebook') for p in sorted((ROOT / folder).glob('*.md'))]
     result = {}
+    dates = ROOT / 'layout/publication-dates.json'
+    defaults = json.loads(dates.read_text()) if dates.exists() else {}
     for path in inputs:
         meta, body = parse(path)
         if vault and meta.get('publish', '').lower() != 'true':
@@ -105,6 +116,8 @@ def read_notes(vault=None):
         title = meta.get('title', path.stem)
         kind = meta.get('kind', 'Essay' if source == 'essays' else 'Note')
         date = meta.get('date', '')
+        if not date and slug != 'saanvi-mehra':
+            date = defaults.get(slug, calendar_date.today().isoformat())
         if not SLUG.fullmatch(slug) or slug in result:
             raise ValueError(f'{path.name}: use a unique lowercase hyphenated slug.')
         if date and not re.fullmatch(r'\d{4}-(0[1-9]|1[0-2])(-\d{2})?', date):
@@ -352,7 +365,7 @@ def poetry_list(note, names):
                         f'<a href="#{keys[following]}">{escape(poems[following][0])}'
                         f'<small lang="en">{escape(translations[following][0])} →</small></a></nav></section>')
     preface = markdown(note.body.partition('## ')[0], names, '../')
-    return template('suman.html', preface=preface, nodes=''.join(nodes), readings=''.join(readings))
+    return template('suman.html', date=note.date_label, preface=preface, nodes=''.join(nodes), readings=''.join(readings))
 
 
 def piece_page(note, names, credits):
@@ -401,10 +414,25 @@ def build(notes):
         fruit.append(f'<a class="hanging-fruit" id="pick-{slug}" href="{n.url}" data-stem="{stem}" '
                      f'style="--x:{x}%;--y:{y}%"><img src="assets/fruit/{stem}.webp?v=3" alt="" width="88" height="104">'
                      f'<span class="fruit-label">{escape(n.title)}<small>{inline(cultivar, names)}</small></span></a>')
+    assigned = {slug for _, _, slug, _, _ in FRUIT}
+    extra = []
+    for i, n in enumerate(reversed([n for n in entries if n.slug not in assigned])):
+        cultivar = CULTIVARS[i % len(CULTIVARS)]
+        label = (f'<img src="assets/fruit/{cultivar}.webp" alt="" width="88" height="104">'
+                 f'<span class="fruit-label">{escape(n.title)}<small>{cultivar.title()}</small></span>')
+        link = f'id="pick-{n.slug}" href="{n.url}"'
+        if i < len(BRANCHES):
+            parent, t, x, y = BRANCHES[i]
+            fruit.append(f'<a class="hanging-fruit" {link} data-stem="twig-{i}" '
+                         f'data-branch="{parent} {t} {x} {y}" style="--x:{x/720:.5%};--y:{y/560:.5%}">{label}</a>')
+        else:
+            extra.append(f'<a class="hanging-fruit" {link}>{label}</a>')
+    # Keep touch targets separate once the drawing is full.
+    fallen = '<div class="fallen">' + ''.join(extra) + '</div>' if extra else ''
     credits = template('credits.html')
     wordmark = template('wordmark.html').strip()
     home = template('home.html', wordmark=wordmark, outer_arc=VERSE[0], inner_arc=VERSE[1], verse_end=VERSE[2], author=BYLINE[0], adaptation=BYLINE[1],
-                    fruit=''.join(fruit), profile=profile_html(notes.get('saanvi-mehra'), names),
+                    fruit=''.join(fruit), fallen=fallen, profile=profile_html(notes.get('saanvi-mehra'), names),
                     made=collection_contents('Made', entries), found=collection_contents('Found', entries))
     pages = {'index.html': template('shell.html', title='Saanvi Mehra', wordmark=wordmark,
                                     description='Saanvi Mehra’s writing and projects, under a mango tree.',
@@ -413,6 +441,9 @@ def build(notes):
                                     skip_target='#made', skip_text='Skip to writing and projects')}
     pages.update({n.url: piece_page(n, names, credits) for n in entries})
     pages.update(agent_pages(notes, entries, names))
+    # Keep first publication dates stable across rebuilds and fresh vault exports.
+    pages['layout/publication-dates.json'] = json.dumps(
+        {n.slug: n.date for n in entries}, sort_keys=True, indent=2) + '\n'
 
     old_paths = {'garden/index.html':'made', 'connections/index.html':'made', 'about/index.html':'about-me',
                  'notes/seventies-california.html':'found'}

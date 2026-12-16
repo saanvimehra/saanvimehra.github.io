@@ -208,3 +208,6 @@ button {font-size:inherit}
 .mango-squish {position:absolute;left:-22%;top:-22%;width:144%;height:144%;pointer-events:none;visibility:hidden}
 .squishing .mango-squish {visibility:visible}
 .squishing .mango-portrait img {visibility:hidden}
+.fallen {display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;padding-bottom:3rem}
+.fallen .hanging-fruit {position:relative;transform:none;height:54px}
+.hanging-fruit:is(:focus-visible,:hover) {z-index:3}

@@ -3,11 +3,14 @@ title: "For Those Who Try"
 slug: "suman"
 kind: "Poetry"
 collection: "Found"
+date: "2026-12-16"
 ---
 
-I was first exposed to Shiv Mangal Singh Suman ji’s poems as an ICSE student and have since been deeply moved by how they advocate for such a simple, stoic life — one built through fortitude and integrity. They were so deeply meaningful to read as a 15-year-old, and even more so when one is at a critical juncture and contemplating what next.
+I first read Shiv Mangal Singh Suman ji’s poems as a fifteen-year-old ICSE student. What moved me then was the simplicity of the life he advocated, a stoic one built on fortitude and integrity.
 
-I suppose it is never really about that. At the end, after accounting for all random variables, all that matters and would have mattered is that we *moved*.
+They mean even more to me now, at a point in my life when I spend a good deal of time wondering, *what next?*
+
+I suppose it was never really about what came next. In the end, after accounting for all the random variables, all that will have mattered is that we *moved*.
 
 We must move. We must remember what matters.
 
