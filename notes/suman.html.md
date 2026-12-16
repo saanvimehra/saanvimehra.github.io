@@ -2,9 +2,11 @@
 
 Poetry
 
-What moves me about Shiv Mangal Singh Suman’s poems is how stoic they are. He takes a question as unwieldy as “What am I supposed to do with my life?” and distils it down to *चलना हमारा काम है*. Our work is to walk.
+I think the most fundamental thing about me is that I’m a trier. I just try, try, and try.
 
-In my head, he’s a little like Anthony Bourdain. You meet a stranger somewhere along the way, you talk a little, you listen a little, and by the time you look up, you’ve covered quite a bit of ground together.
+Somewhere in my head, Shiv Mangal Singh Suman sits next to Anthony Bourdain. I can quite easily imagine Bourdain saying *चलना हमारा काम है*. Our work is to walk.
+
+For all his stoicism, Suman repeats that line seven times in one poem. I like to think he needed the reminder as often as I do.
 
 ## वरदान माँगूँगा नहीं
 
