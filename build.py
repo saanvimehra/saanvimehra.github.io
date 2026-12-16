@@ -21,15 +21,16 @@ FRUIT = [
     ('langra', 'Langra', 'lucky-13', 16.38889, 46.78571),
     ('safeda', 'Safeda', 'guthli', 84.72222, 32.32143),
     ('kesar', 'Kesar', 'the-finitude-of-god', 54.58333, 41.07143),
+    ('dasheri', 'Dasheri', 'suman', 64.16667, 36.78571),
 ]
 # Additional fruit hang from these branches in the drawing's 720 × 560 coordinates.
 BRANCHES = [
-    ('lower-right', .62, 475, 402), ('upper-left', .82, 240, 203),
+    ('upper-left', .82, 240, 203), ('lower-right', .62, 475, 402),
     ('crest', .80, 462, 100), ('right', .69, 502, 294),
     ('left', .51, 238, 374), ('upper-tip', .95, 147, 150),
     ('east-tip', .77, 581, 390), ('leader', .34, 342, 321),
 ]
-CULTIVARS = ['chausa', 'dasheri', 'alphonso', 'langra', 'safeda', 'kesar']
+CULTIVARS = ['langra', 'alphonso', 'kesar', 'safeda']
 COLLECTIONS = ('Found', 'Made')
 VERSE = ('I see my life extending before me', 'like a mango tree,',
          'and I plan to make the most Frooti out of it.')

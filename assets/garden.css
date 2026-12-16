@@ -211,3 +211,5 @@ button {font-size:inherit}
 .fallen {display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;padding-bottom:3rem}
 .fallen .hanging-fruit {position:relative;transform:none;height:54px}
 .hanging-fruit:is(:focus-visible,:hover) {z-index:3}
+#pick-suman img {width:60%;height:82%;max-height:clamp(34px,6vw,52px);filter:brightness(1.16) saturate(1.1) drop-shadow(0 2px 2px #392f1640)}
+#pick-suman .fruit-label {top:auto;bottom:108%}
