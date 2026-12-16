@@ -1,0 +1,31 @@
+.suman {width:min(89%,680px);margin:clamp(2rem,6vw,5rem) auto}
+.suman [lang=hi] {font-family:"Kohinoor Devanagari","Noto Serif Devanagari",serif}
+.suman header,.suman nav {display:flex;align-items:center;justify-content:space-between;gap:1em}
+.suman a {color:var(--link-ink);text-decoration-color:var(--original-green)}
+.suman h1 {margin:clamp(2rem,5vw,3.5rem) 0 1.8rem;font-size:clamp(1.9rem,5vw,2.7rem);line-height:1.4}
+.suman small {display:block;font:400 1rem/1.4 var(--sans);color:var(--muted)}
+.suman h1 small {font-size:1.15rem}
+.suman ul {padding:0;margin:0;list-style:none}
+.suman li {border-top:1px solid var(--rule)}
+.suman .poem {display:block;color:var(--ink);font-size:clamp(1.3rem,3vw,1.65rem);line-height:1.5;text-decoration:none;padding:.8em 0}
+.suman .poem:is(:hover,:focus-visible) {color:var(--link-ink)}
+.reading {width:fit-content;max-width:100%;margin:clamp(2.5rem,7vh,5rem) auto;min-width:min(100%,26rem)}
+.reading h2 {outline:none;font-size:clamp(1.65rem,3.1vw,2.45rem);line-height:1.45;margin-bottom:1em}
+.verse {font-size:clamp(1.13rem,1.7vw,1.42rem);line-height:1.85}
+.verse p+p {margin-top:1.45em}
+.source {margin:2em 0}
+.reading nav {justify-content:space-between;border-top:1px solid var(--rule);padding-top:1.6rem}
+.reading nav a:first-child {font-family:var(--sans);white-space:nowrap}
+.reading nav a:last-child {text-align:right}
+.reading h2 {margin-bottom:.65rem}
+.reading h2 small {font-size:1.2rem;margin-top:.25rem}
+.translate {display:block;padding:.35em 0;border:none;background:none;color:var(--link-ink);font:1rem var(--sans);text-decoration:underline var(--original-green);text-underline-offset:3px}
+.verse {margin-top:1.6rem}
+.verse .gloss {display:block;width:fit-content;max-width:100%}
+.verse .gloss-trigger {text-align:left;color:var(--ink);text-decoration:underline dotted var(--original-green) 1.5px;text-underline-offset:3px}
+.verse .gloss-trigger:is(:hover,[aria-expanded=true]) {color:var(--link-ink);background:var(--pale)}
+.verse .gloss-card {pointer-events:none;font-size:1.05rem}
+.verse .parallel,.bilingual .gloss {display:none}
+.bilingual .parallel {display:block;margin-bottom:.75rem}
+.parallel [lang=en] {display:block;color:var(--link-ink);font:1.08rem/1.45 var(--sans)}
+.suman .preface {font-family:var(--sans);margin-bottom:1.8rem}

@@ -320,6 +320,41 @@ def collection_contents(label, entries):
             if rows else '<p class="coming-soon">Coming soon.</p>')
 
 
+def bilingual_verse(key, verse, translation):
+    paragraphs = []
+    for i, (hi, en) in enumerate(zip(verse.split('\n\n'), translation.split('\n\n'), strict=True)):
+        lines = []
+        for j, (original, gloss) in enumerate(zip(hi.splitlines(), en.splitlines(), strict=True)):
+            anchor = f'{key}-{i}-{j}'
+            lines.append(f'<span class="gloss"><span class="gloss-link">{escape(original)}</span>'
+                         f'<span class="gloss-card" id="{anchor}" lang="en" hidden>{escape(gloss)}</span></span>')
+        paragraphs.append('<p>' + '\n'.join(lines) + '</p>')
+    return '\n'.join(paragraphs)
+
+
+def poetry_list(note, names):
+    keys = ['vardaan', 'chalna', 'pathik', 'panchhi']
+    english = (ROOT / 'layout/suman-en.txt').read_text(encoding='utf-8')
+    def sections(text):
+        return [s.strip().split('\n\n', 1) for s in text.split('## ')[1:]]
+    poems, translations = sections(note.body), sections(english)
+    nodes, readings = [], []
+    for i, (key, (title, body), (name, translation)) in enumerate(zip(keys, poems, translations, strict=True)):
+        label = f'{escape(title)}<small lang="en">{escape(name)}</small>'
+        nodes.append(f'<li><a href="#{key}" class="poem {key}">{label}</a></li>')
+        following = (i + 1) % len(keys)
+        verse, source = body.rsplit('\n\n', 1)
+        readings.append(f'<section id="{key}" class="reading"><h2 tabindex="-1">{label}</h2>'
+                        '<button class="translate" lang="en" type="button" aria-pressed="false" hidden>Show all translations</button>'
+                        f'<div class="verse">{bilingual_verse(key, verse, translation)}</div>'
+                        f'<div class="source">{inline(source, names, "../")}</div>'
+                        f'<nav><a href="#index" lang="en">← All poems</a>'
+                        f'<a href="#{keys[following]}">{escape(poems[following][0])}'
+                        f'<small lang="en">{escape(translations[following][0])} →</small></a></nav></section>')
+    preface = markdown(note.body.partition('## ')[0], names, '../')
+    return template('suman.html', preface=preface, nodes=''.join(nodes), readings=''.join(readings))
+
+
 def piece_page(note, names, credits):
     collection = (note.collections or ('Made',))[0]
     title = escape(note.title)
@@ -336,6 +371,10 @@ def piece_page(note, names, credits):
     main = (f'<article class="{article_class}"><header>'
             f'<a class="back-link" href="../index.html#{collection.lower()}">← {collection}</a>'
             f'<h1>{title}</h1>{date}</header>{body}</article>')
+    if note.slug == 'suman':
+        main = poetry_list(note, names)
+        extras = ('<link rel="stylesheet" href="../assets/suman.css">'
+                  '<script defer src="../assets/suman.js"></script>')
     return template('shell.html', title=f'{title} · Saanvi Mehra', description=title, wordmark=template('wordmark.html').strip(),
                     page_class='piece-page', root='../', credits=credits, extras=extras, page_path=note.url, page_type='article',
                     alternate=note.slug+'.html.md', main=main, skip_target='#main', skip_text='Skip to piece')
