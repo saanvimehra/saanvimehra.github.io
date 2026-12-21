@@ -33,7 +33,7 @@ function makeVine(canopy, onBrush) {
   stem('alphonso','left-low',.34,[150,327,140,332,141,346],.95);
   stem('safeda','east',.66,[604,160,610,158,610,181],1);
   stem('langra','western',.76,[129,248,118,245,118,262],1);
-  stem('kesar','leader',.86,[377,210,395,208,393,230],1.1);
+  stem('kesar','leader',.91,[380,203,394,203,393,222],1.35);
   stem('dasheri','crest',.86,[461,80,461,87,460,94],1.4);
   const fruitLinks=new Map([...canopy.querySelectorAll('[data-stem]')].map(a=>[a.dataset.stem,a]));
   for (const [name, link] of fruitLinks) {

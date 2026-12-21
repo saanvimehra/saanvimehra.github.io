@@ -20,7 +20,7 @@ FRUIT = [
     ('alphonso', 'Alphonso/ *Hapus*', 'stanford-essays', 19.58333, 61.78571),
     ('langra', 'Langra', 'lucky-13', 16.38889, 46.78571),
     ('safeda', 'Safeda', 'guthli', 84.72222, 32.32143),
-    ('kesar', 'Kesar', 'the-finitude-of-god', 54.58333, 41.07143),
+    ('kesar', 'Kesar', 'the-finitude-of-god', 54.58333, 39.64286),
     ('dasheri', 'Dasheri', 'suman', 63.88889, 16.78571),
 ]
 # Additional fruit hang from these branches in the drawing's 720 × 560 coordinates.
@@ -412,7 +412,7 @@ def build(notes):
         if slug not in notes:
             continue
         n = notes[slug]
-        version = 5 if stem in ('dasheri', 'kesar') else 3
+        version = 6 if stem in ('dasheri', 'kesar') else 3
         fruit.append(f'<a class="hanging-fruit" id="pick-{slug}" href="{n.url}" data-stem="{stem}" '
                      f'style="--x:{x}%;--y:{y}%"><img src="assets/fruit/{stem}.webp?v={version}" alt="" width="88" height="104">'
                      f'<span class="fruit-label">{escape(n.title)}<small>{inline(cultivar, names)}</small></span></a>')
