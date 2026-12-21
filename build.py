@@ -412,7 +412,7 @@ def build(notes):
         if slug not in notes:
             continue
         n = notes[slug]
-        version = {'dasheri': 6, 'kesar': 7}.get(stem, 3)
+        version = {'dasheri': 8, 'kesar': 7}.get(stem, 3)
         fruit.append(f'<a class="hanging-fruit" id="pick-{slug}" href="{n.url}" data-stem="{stem}" '
                      f'style="--x:{x}%;--y:{y}%"><img src="assets/fruit/{stem}.webp?v={version}" alt="" width="88" height="104">'
                      f'<span class="fruit-label">{escape(n.title)}<small>{inline(cultivar, names)}</small></span></a>')

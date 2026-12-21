@@ -213,5 +213,6 @@ button {font-size:inherit}
 .hanging-fruit:is(:focus-visible,:hover) {z-index:3}
 .hanging-fruit:is([data-stem="dasheri"],[data-stem="kesar"]) {grid-template-rows:100%}
 .hanging-fruit:is([data-stem="dasheri"],[data-stem="kesar"]) img {height:100%}
+.hanging-fruit[data-stem="dasheri"] {height:max(44px,11.7%)}
 .hanging-fruit[data-stem="kesar"] img {max-height:11vw}
 #pick-suman .fruit-label {top:auto;bottom:108%}
