@@ -211,6 +211,7 @@ button {font-size:inherit}
 .fallen {display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;padding-bottom:3rem}
 .fallen .hanging-fruit {position:relative;transform:none;height:54px}
 .hanging-fruit:is(:focus-visible,:hover) {z-index:3}
-#pick-suman {grid-template-rows:100%}
-#pick-suman img {height:100%}
+.hanging-fruit:is([data-stem="dasheri"],[data-stem="kesar"]) {grid-template-rows:100%}
+.hanging-fruit:is([data-stem="dasheri"],[data-stem="kesar"]) img {height:100%}
+.hanging-fruit[data-stem="kesar"] img {max-height:11vw}
 #pick-suman .fruit-label {top:auto;bottom:108%}

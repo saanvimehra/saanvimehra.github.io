@@ -21,12 +21,12 @@ FRUIT = [
     ('langra', 'Langra', 'lucky-13', 16.38889, 46.78571),
     ('safeda', 'Safeda', 'guthli', 84.72222, 32.32143),
     ('kesar', 'Kesar', 'the-finitude-of-god', 54.58333, 41.07143),
-    ('dasheri', 'Dasheri', 'suman', 64.16667, 30.71429),
+    ('dasheri', 'Dasheri', 'suman', 63.88889, 16.78571),
 ]
 # Additional fruit hang from these branches in the drawing's 720 × 560 coordinates.
 BRANCHES = [
     ('upper-left', .82, 240, 203), ('lower-right', .62, 475, 402),
-    ('crest', .80, 462, 100), ('right', .69, 502, 294),
+    ('right', .69, 502, 294),
     ('left', .51, 238, 374), ('upper-tip', .95, 147, 150),
     ('east-tip', .77, 581, 390), ('leader', .34, 342, 321),
 ]
@@ -412,7 +412,7 @@ def build(notes):
         if slug not in notes:
             continue
         n = notes[slug]
-        version = 4 if stem == 'dasheri' else 3
+        version = 5 if stem in ('dasheri', 'kesar') else 3
         fruit.append(f'<a class="hanging-fruit" id="pick-{slug}" href="{n.url}" data-stem="{stem}" '
                      f'style="--x:{x}%;--y:{y}%"><img src="assets/fruit/{stem}.webp?v={version}" alt="" width="88" height="104">'
                      f'<span class="fruit-label">{escape(n.title)}<small>{inline(cultivar, names)}</small></span></a>')
