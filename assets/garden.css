@@ -80,7 +80,7 @@ button {font-size:inherit}
 .tree-explorer {justify-self:center;width:min(100%,max(500px,85svh));min-width:0}
 .canopy {position:relative;isolation:isolate;aspect-ratio:1;touch-action:pan-y pinch-zoom}
 .canopy {aspect-ratio:720/560}
-.vine-still,.vine-drawing {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.vine-still,.vine-still>*,.vine-drawing {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hanging-fruit {--bend:0deg;--dx:0px;--dy:0px;position:absolute;left:var(--x);top:var(--y);width:max(44px,9%);height:max(44px,10.5%);display:grid;justify-items:center;align-items:start;text-decoration:none;transform:translate(-50%,0);border-radius:45%;-webkit-tap-highlight-color:transparent}
 .hanging-fruit img {display:block;width:68%;height:90%;max-height:100%;object-fit:contain;object-position:center top;transform-origin:50% 3%;transform:translate(var(--dx),var(--dy)) rotate(var(--bend));filter:drop-shadow(0 2px 2px #392f1640);user-select:none;-webkit-user-drag:none}
 .hanging-fruit:is(:focus-visible,:hover,[aria-expanded=true]) {z-index:2}
@@ -211,5 +211,5 @@ button {font-size:inherit}
 .fallen {display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;padding-bottom:3rem}
 .fallen .hanging-fruit {position:relative;transform:none;height:54px}
 .hanging-fruit:is(:focus-visible,:hover) {z-index:3}
-#pick-suman img {width:60%;height:82%;max-height:clamp(34px,6vw,52px);filter:brightness(1.16) saturate(1.1) drop-shadow(0 2px 2px #392f1640)}
+#pick-suman img {height:100%}
 #pick-suman .fruit-label {top:auto;bottom:108%}
